@@ -31,4 +31,4 @@ Here's the source repository of the snap: <https://github.com/Lin-Buo-Ren/speedt
 
 ## Note
 
-This snap is featured in an unofficial snapcrafters community live stream: <https://www.youtube.com/watch?v=qC0cjxot1BY>
+This snap is featured in [Snapping speedtest-cli - Unofficial snapcrafters community live stream - YouTube](https://www.youtube.com/watch?v=qC0cjxot1BY)
